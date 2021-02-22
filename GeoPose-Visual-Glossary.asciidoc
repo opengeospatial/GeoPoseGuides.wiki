@@ -1,4 +1,4 @@
-This glossary aims to provide the members of the GeoPose Standard Working Group with a visual language to better communicate the different concepts that the standard is based on. The associated incrustations and 3D models can be reused in presentations or documentation for other audiences, but it is recommended to speak with their authors before doing so, to properly adapt them to other mediums.
+This glossary aims to provide the members of the GeoPose Standard Working Group with a visual language to better communicate the key concepts on which the standard is based. The associated incrustations and 3D models can be reused in presentations or documentation for other audiences, but it is recommended to speak with their authors before doing so, to properly adapt them to other application formats.
 
 Basic Concepts
 ===
